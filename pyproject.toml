@@ -23,7 +23,7 @@ dependencies = [
     "plotly>=6.0",
     "pyarrow>=20.0",
     "quantecon>=0.8",
-    "risklabai @ git+https://github.com/RiskLabAI/RiskLabAI.py",
+    "risklabai==1.0.8",
     "tzdata>=2026.1",
 ]
 
